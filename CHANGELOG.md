@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1](https://github.com/luminartech/vlanctl/compare/v0.2.0...v0.2.1) - 2026-12-08
+
+### Fixed
+
+- update serde_json to 1.0.157 for RUSTSEC-2026-0649, -0650 and -0659
+
 ## [0.2.0](https://github.com/luminartech/vlanctl/compare/v0.1.0...v0.2.0) - 2026-09-30
 
 ### Added
